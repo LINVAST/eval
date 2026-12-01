@@ -20,74 +20,6 @@ input deduplication. The JDK row has been removed and the Java subtotal recomput
 from the remaining historical rows. Current corpus totals and language proportions
 require a fresh evaluation; these tables do not measure the new selection policy.
 
-#### C
-
-| Repository | Constructs | Passed | Failed | Pass% |
-| ---------- | ---------- | ------ | ------ | ----- |
-| 8cc | 277 | 270 | 7 | 97.5% |
-| cmus | 1862 | 1655 | 207 | 88.9% |
-| linenoise | 86 | 85 | 1 | 98.8% |
-| miniml-parser | 25 | 21 | 4 | 84.0% |
-| packcc | 225 | 190 | 35 | 84.4% |
-| picoc | 603 | 591 | 12 | 98.0% |
-| smalljsonparser | 24 | 24 | 0 | 100.0% |
-| tinyexpr | 79 | 78 | 1 | 98.7% |
-| **Total** | **3181** | **2914** | **267** | **91.6%** |
-
-#### Go
-
-| Repository | Constructs | Passed | Failed | Pass% |
-| ---------- | ---------- | ------ | ------ | ----- |
-| cobra | 285 | 262 | 23 | 91.6% |
-| gum | 199 | 196 | 3 | 98.5% |
-| hcl | 1034 | 1017 | 17 | 98.4% |
-| lf | 409 | 386 | 23 | 94.4% |
-| task | 904 | 801 | 103 | 88.6% |
-| **Total** | **2831** | **2662** | **169** | **94.0%** |
-
-#### Java
-
-| Repository | Constructs | Passed | Failed | Pass% |
-| ---------- | ---------- | ------ | ------ | ----- |
-| antlr4 | 3623 | 3623 | 0 | 100.0% |
-| graal | 140313 | 136112 | 4201 | 97.0% |
-| javapoet | 454 | 449 | 5 | 98.9% |
-| jdk11 | 253978 | 250807 | 3171 | 98.8% |
-| **Total** | **398368** | **390991** | **7377** | **98.1%** |
-
-#### Kotlin
-
-| Repository | Constructs | Passed | Failed | Pass% |
-| ---------- | ---------- | ------ | ------ | ----- |
-| detekt | 2973 | 2821 | 152 | 94.9% |
-| kotlin-benchmarks | 362 | 359 | 3 | 99.2% |
-| kotlinx-benchmark | 688 | 517 | 171 | 75.2% |
-| ktor | 11025 | 8876 | 2149 | 80.5% |
-| okhttp | 6818 | 5986 | 832 | 87.8% |
-| **Total** | **21866** | **18559** | **3307** | **84.9%** |
-
-#### Lua
-
-| Repository | Constructs | Passed | Failed | Pass% |
-| ---------- | ---------- | ------ | ------ | ----- |
-| bump | 25 | 25 | 0 | 100.0% |
-| lite | 72 | 72 | 0 | 100.0% |
-| lite-plugins | 58 | 58 | 0 | 100.0% |
-| luarocks | 311 | 310 | 1 | 99.7% |
-| middleclass | 9 | 9 | 0 | 100.0% |
-| **Total** | **475** | **474** | **1** | **99.8%** |
-
-#### Python
-
-| Repository | Constructs | Passed | Failed | Pass% |
-| ---------- | ---------- | ------ | ------ | ----- |
-| click | 719 | 708 | 11 | 98.5% |
-| flask | 461 | 443 | 18 | 96.1% |
-| httpx | 533 | 522 | 11 | 97.9% |
-| pytest | 127 | 125 | 2 | 98.4% |
-| requests | 321 | 311 | 10 | 96.9% |
-| **Total** | **2161** | **2109** | **52** | **97.6%** |
-
 #### How it works
 
 ```
@@ -272,16 +204,11 @@ include the real CLI exit-code tests; otherwise those tests are skipped.
 - C functions frequently reference file-scope globals, types, and macros defined in sibling headers (e.g. `CJSON_PUBLIC`, `global_error`, struct tags). The minimal `<construct>` wrapper does not include these, so such functions fail the wrapper parse even though the whole file parses at file-level. This is a known C trade-off, not a bug.
 - One `linvast ast` CLI invocation is spawned per unique construct. Large repositories can be slow; prefer a smaller project or package for exploratory runs.
 
-*Notes*:
-
-- Source captures use original UTF-8 byte offsets. The [UTF-8 extraction audit](reports/utf8-offset-audit.md) records the slicing fix and a six-repository before/after comparison: 1,653 sampled units, none changed. The full published corpus has not been re-audited.
-- Each evaluated project prints its own `summary:` line, and a single `=== TOTAL (complete/aborted) ===` reports the run status and aggregate counts. The historical tables above predate this accounting and selection policy.
-
 ## LINVAST dependency selection
 
 Builds use the neighboring **local LINVAST source checkout by default** in both
 Debug and Release. For this repository layout, it is `../LINVAST` relative to
-the evaluation root. The projects currently declare version **3.0.0**.
+the evaluation root.
 
 Build explicitly against local source, or override the checkout location:
 
@@ -292,14 +219,6 @@ dotnet build CLI/CLI/CLI.csproj -p:LinvastSourceRoot=/path/to/LINVAST
 
 Local mode requires both the core and imperative projects and fails clearly if
 either is missing. It uses checkout changes directly. There is no automatic
-fallback to packages. Use `-p:UseLocalLinvast=false` to explicitly select exactly
-version **3.0.0** of both NuGet packages. The obsolete comparer package is no longer
-used; the CLI uses the comparison helper from the current neighboring CLI source.
+fallback to packages. Use `-p:UseLocalLinvast=false` to explicitly select latest versions
+of both NuGet packages.
 
-Use the same property for `dotnet run` or `dotnet publish`. If restoring separately,
-pass the same selection to both restore and build/publish; restore again when
-switching dependency modes before using `--no-restore`.
-
-`./eval` uses local source by default. `UseLocalLinvast=false ./eval` explicitly
-selects packages. The runner places build artifacts under `results/build/`,
-including those from the referenced local projects.
