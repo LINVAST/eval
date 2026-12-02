@@ -1,0 +1,70 @@
+{
+  "tools": {
+    "python": {
+      "path": "/usr/bin/python3",
+      "version": "3.11.16 (main, Oct 22 2026, 22:02:18) [GCC 16.2.1 20260810]",
+      "sha256": "863c4dda189bf14d4fb8eb192549342287008dd178913fe8559a94e0bb2d89cf"
+    },
+    "fd": {
+      "path": "/usr/bin/fd",
+      "version": "fd 10.5.0",
+      "sha256": "fb79efe01b5bec2dcf1adf820fc183f244b985aedb3b9adb362bc0078440abbd"
+    },
+    "git": {
+      "path": "/usr/bin/git",
+      "version": "git version 2.55.0",
+      "sha256": "93473c28694fd72bd889364107cd2770514de59780885a6a4aafca4d602e30ad"
+    },
+    "dotnet": {
+      "path": "/usr/share/dotnet/dotnet",
+      "version": "10.0.112",
+      "sha256": "889c43de22622b76e170b52832e92ee6b966486d51ee4dd7f107e3114cb6ddc4"
+    },
+    "tree_sitter": {
+      "path": "/usr/bin/tree-sitter",
+      "version": "tree-sitter 0.26.9",
+      "sha256": "ed77f2b00e01b814a1f7b444732413af65242b0c0005f8020894faf36800e709"
+    },
+    "cc": {
+      "path": "/usr/bin/gcc",
+      "version": "gcc (GCC) 16.2.1 20260810\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+      "sha256": "8aac907d6fbf40394b424b5fa4a2ad1aa291dac7d3a0315c5b415c1f5ace1287"
+    },
+    "cxx": {
+      "path": "/usr/bin/c++",
+      "version": "c++ (GCC) 16.2.1 20260810\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+      "sha256": "f04191f6a7b2cd7d9a62e1745872b8a6088791e5af6955488c69c9b2c4668bc9"
+    }
+  },
+  "platform": "Linux-6.18.50-2-lts-x86_64-with-glibc2.44",
+  "sources": {
+    "evaluation": {
+      "path": "/home/user/linvast/eval",
+      "repository": true,
+      "commit": "b02ef32e02d685a8758bf4fac16b88fce622c546",
+      "dirty": false,
+      "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed_files": []
+    },
+    "cli": {
+      "path": "/home/user/linvast/eval/CLI",
+      "repository": true,
+      "commit": "3f4cc4f7edd079a710f0ca8d98478245f0634436",
+      "dirty": false,
+      "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed_files": []
+    }
+  },
+  "extractor_sha256": "c778efaad10bf435df72f573a840cb8bd8b379e4e8190d59c9afb01fd38c2543",
+  "extraction_files": {
+    "extractors/extract-functions.py": "c778efaad10bf435df72f573a840cb8bd8b379e4e8190d59c9afb01fd38c2543",
+    "extractors/parser_cache.py": "c1f7a352b3f623373b64d32ac0293976f092aacfd80315298db3a88ee2dac60f",
+    "extractors/grammars.lock.json": "1a3bce0e4e21d6861035441d3b0c6795d99abdee5b11edd41487cfcbe868ee57",
+    "provenance.py": "0c861b1b67df0f1ad084b4e05108a5dcffdf510661fa344e824bfed5ecff4032"
+  },
+  "build_settings": {
+    "UseLocalLinvast": null,
+    "LinvastSourceRoot": null
+  },
+  "cli_sha256": "799e1b089c65df073f5e04f10e6dd0bff2e2d4cd9e13dcd7334e3df3fe249f9e"
+}

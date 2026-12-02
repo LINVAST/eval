@@ -1,0 +1,323 @@
+{
+  "c": {
+    "identity": {
+      "schema": 1,
+      "grammar": {
+        "url": "https://github.com/tree-sitter/tree-sitter-c",
+        "revision": "b780e47fc780ddc8da13afa35a3f4ed5c157823d"
+      },
+      "sources": {
+        "files": {
+          "grammar.js": "f362b9fe06db321464fc77f1e5ba2ce089baec9d18f4defddb0c9ca87885e546",
+          "package.json": "d4e92f1f5e15a75b84e22aee41afea8cec6c59a1f700a6423adfbabacce0e751",
+          "src/grammar.json": "d0bc53bfd8e9eff4d5e0c3ca2c8049bec2caa8a15f119807de68fd527f172368",
+          "src/node-types.json": "23e819ef1eefd357bb6eba844f47f8492f6a88da3e5046b06ec4acd4da8a9fd6",
+          "src/parser.c": "f2883ff9b21f4a5bd5553c1b10366c418947d17a7bc6bf256124a7542f079dd2",
+          "src/tree_sitter/alloc.h": "b29c1c9fb7cc82f58c84b376df1297d6e2737a1d655fd356db0859e3c29c2fea",
+          "src/tree_sitter/array.h": "31e60a1bff6f715afacce03b5b70efe42b58371b4f9595dd4af52a577ff9608c",
+          "src/tree_sitter/parser.h": "180b893c8734778fd32f372dfbc27bd6ad1cd2221f26150b31256ff6716320d2",
+          "tree-sitter.json": "9a823f24385fbb5fa06e52c258c726449c4e417a4476306589b6dcfaf9b831ee"
+        },
+        "sha256": "afcf58f7b61c64b428821ccbc8822d898073f2554aadf961e8660125fb6e20fe"
+      },
+      "tree_sitter": {
+        "path": "/usr/bin/tree-sitter",
+        "version": "tree-sitter 0.26.9",
+        "sha256": "ed77f2b00e01b814a1f7b444732413af65242b0c0005f8020894faf36800e709"
+      },
+      "cc": {
+        "path": "/usr/bin/gcc",
+        "version": "gcc (GCC) 16.2.1 20260810\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "sha256": "8aac907d6fbf40394b424b5fa4a2ad1aa291dac7d3a0315c5b415c1f5ace1287"
+      },
+      "cxx": {
+        "path": "/usr/bin/c++",
+        "version": "c++ (GCC) 16.2.1 20260810\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "sha256": "f04191f6a7b2cd7d9a62e1745872b8a6088791e5af6955488c69c9b2c4668bc9"
+      },
+      "platform": {
+        "system": "Linux",
+        "machine": "x86_64"
+      },
+      "environment": {
+        "CFLAGS": null,
+        "CXXFLAGS": null,
+        "CPPFLAGS": null,
+        "LDFLAGS": null,
+        "AR": null,
+        "CXXSTDLIB": null,
+        "CRATE_CC_NO_DEFAULTS": null
+      }
+    },
+    "library": "/home/user/linvast/eval/extractors/c.so",
+    "library_sha256": "cbbd4827ee02cd5c018ab41f10d8404ff8741159054b352d9a6d763c506ba3c7"
+  },
+  "go": {
+    "identity": {
+      "schema": 1,
+      "grammar": {
+        "url": "https://github.com/tree-sitter/tree-sitter-go",
+        "revision": "2346a3ab1bb3857b48b29d779a1ef9799a248cd7"
+      },
+      "sources": {
+        "files": {
+          "grammar.js": "53e114833c6769d8a86b9e2dfab8bb68b0aaf185e7008a5c572bfa21b77aff1b",
+          "package.json": "63e08578adc8af9f86e45dc3127bc61722b4abb9c2e78cf6e1cc0b121f132f82",
+          "src/grammar.json": "0dcc665aa521a1b73a200be13b4e376780cca037d764a165f12864babfe28000",
+          "src/node-types.json": "8d77e723df0f0dfccb66d4571a5c3c17ecfb6c90959044c0992146b21f383bff",
+          "src/parser.c": "3dbf6ed1238b5dfcf2be4d2f2d4cb27a14d34f34d7784eccccbfd532fd4a6d85",
+          "src/tree_sitter/alloc.h": "b29c1c9fb7cc82f58c84b376df1297d6e2737a1d655fd356db0859e3c29c2fea",
+          "src/tree_sitter/array.h": "5bdf6ed1a78e3409fd443e085ca967a64c188a5d082aaf7f819bccd53a471c94",
+          "src/tree_sitter/parser.h": "180b893c8734778fd32f372dfbc27bd6ad1cd2221f26150b31256ff6716320d2",
+          "tree-sitter.json": "80d8a24648d35abb30a3cb2dbcc3a1af3919f274bcabcc277c0d9535d60abf9e"
+        },
+        "sha256": "318004048dfb4e1d523a62b59363e48d00cb71e90edf38bd877e9391e7256fc2"
+      },
+      "tree_sitter": {
+        "path": "/usr/bin/tree-sitter",
+        "version": "tree-sitter 0.26.9",
+        "sha256": "ed77f2b00e01b814a1f7b444732413af65242b0c0005f8020894faf36800e709"
+      },
+      "cc": {
+        "path": "/usr/bin/gcc",
+        "version": "gcc (GCC) 16.2.1 20260810\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "sha256": "8aac907d6fbf40394b424b5fa4a2ad1aa291dac7d3a0315c5b415c1f5ace1287"
+      },
+      "cxx": {
+        "path": "/usr/bin/c++",
+        "version": "c++ (GCC) 16.2.1 20260810\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "sha256": "f04191f6a7b2cd7d9a62e1745872b8a6088791e5af6955488c69c9b2c4668bc9"
+      },
+      "platform": {
+        "system": "Linux",
+        "machine": "x86_64"
+      },
+      "environment": {
+        "CFLAGS": null,
+        "CXXFLAGS": null,
+        "CPPFLAGS": null,
+        "LDFLAGS": null,
+        "AR": null,
+        "CXXSTDLIB": null,
+        "CRATE_CC_NO_DEFAULTS": null
+      }
+    },
+    "library": "/home/user/linvast/eval/extractors/go.so",
+    "library_sha256": "1612f8fd958ba1ec981bf4b91e2ff399f1e54d26a9da68e5b60b0d7cd00616fc"
+  },
+  "java": {
+    "identity": {
+      "schema": 1,
+      "grammar": {
+        "url": "https://github.com/tree-sitter/tree-sitter-java",
+        "revision": "e10607b45ff745f5f876bfa3e94fbcc6b44bdc11"
+      },
+      "sources": {
+        "files": {
+          "grammar.js": "b89ada7566bda16a8d7a710755c27824d6097e44b8d3b1dafbb749f3c34d13e0",
+          "package.json": "c0c99e633aa28b2c1c58e61f91211391a9363d7d532aa5795bf4003f2dc14dba",
+          "src/grammar.json": "47ca521cd7a888d671d9f26301e8697fa686e04912032e959d242b5f25877eb6",
+          "src/node-types.json": "19c46facc653381c337ff6cad75dd8b052524179a366c80825d6d0010520eef2",
+          "src/parser.c": "4add5150cf4531eb5dd97f3343dcf65cd11704c84711348b328582b83424a0e4",
+          "src/tree_sitter/alloc.h": "b29c1c9fb7cc82f58c84b376df1297d6e2737a1d655fd356db0859e3c29c2fea",
+          "src/tree_sitter/array.h": "5bdf6ed1a78e3409fd443e085ca967a64c188a5d082aaf7f819bccd53a471c94",
+          "src/tree_sitter/parser.h": "a1f6ef161fbaf48a0e10fca90ef5290a062462b307b3898aa562993853b9f80a",
+          "tree-sitter.json": "5b8f0cb5514a4a04720beba0e5991c48837844fe0ce2ba2d02ec7e6a44a344d8"
+        },
+        "sha256": "1df8cfa0e698214912b26b0d1e3e18c8c680ec3eff4fd84ac9d79d833b3856e2"
+      },
+      "tree_sitter": {
+        "path": "/usr/bin/tree-sitter",
+        "version": "tree-sitter 0.26.9",
+        "sha256": "ed77f2b00e01b814a1f7b444732413af65242b0c0005f8020894faf36800e709"
+      },
+      "cc": {
+        "path": "/usr/bin/gcc",
+        "version": "gcc (GCC) 16.2.1 20260810\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "sha256": "8aac907d6fbf40394b424b5fa4a2ad1aa291dac7d3a0315c5b415c1f5ace1287"
+      },
+      "cxx": {
+        "path": "/usr/bin/c++",
+        "version": "c++ (GCC) 16.2.1 20260810\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "sha256": "f04191f6a7b2cd7d9a62e1745872b8a6088791e5af6955488c69c9b2c4668bc9"
+      },
+      "platform": {
+        "system": "Linux",
+        "machine": "x86_64"
+      },
+      "environment": {
+        "CFLAGS": null,
+        "CXXFLAGS": null,
+        "CPPFLAGS": null,
+        "LDFLAGS": null,
+        "AR": null,
+        "CXXSTDLIB": null,
+        "CRATE_CC_NO_DEFAULTS": null
+      }
+    },
+    "library": "/home/user/linvast/eval/extractors/java.so",
+    "library_sha256": "5044242ffe14b8cb7d411f6928cedfd6d14ec60e3786433a5e7f7b9ec33ad7bb"
+  },
+  "kotlin": {
+    "identity": {
+      "schema": 1,
+      "grammar": {
+        "url": "https://github.com/fwcd/tree-sitter-kotlin",
+        "revision": "d6af96d2e23ef0a8ff5ab512864378cf08fba311"
+      },
+      "sources": {
+        "files": {
+          "grammar.js": "462034591e9c53025e218e72c7fa42d19d9a0980d95c2a2e184135f8de4189a4",
+          "package.json": "f46142abc39fd5dd4298dbf8d234c7fb7deb60a8ebbb11e42e89575724a5ddeb",
+          "src/grammar.json": "b3b03a895464780a0a946b0a4baa7397599c4711ba8073357a78b69916f67ee1",
+          "src/node-types.json": "c52aeae846963fe9bc82cc81e2715344e9976fff99469a127c91988ad3787c72",
+          "src/parser.c": "d489e0ee02b320ffc1a67c55245b0e150317dfd80321678370c2a2145a0111f3",
+          "src/scanner.c": "a3c22a33953365af2b6a9408fd7c3828d4c1e83fb95a4ce29a854410ee16e99b",
+          "src/tree_sitter/alloc.h": "b29c1c9fb7cc82f58c84b376df1297d6e2737a1d655fd356db0859e3c29c2fea",
+          "src/tree_sitter/array.h": "5bdf6ed1a78e3409fd443e085ca967a64c188a5d082aaf7f819bccd53a471c94",
+          "src/tree_sitter/parser.h": "a1f6ef161fbaf48a0e10fca90ef5290a062462b307b3898aa562993853b9f80a",
+          "tree-sitter.json": "1f9dfebeb6568a671423f871848e2a291cc085dff21ada64c4a65d36afc3b17c"
+        },
+        "sha256": "2ec62d2b74b82cf53dd5b8dfcfdbf8fca8231e843cf6e3a10ef039ada16439a5"
+      },
+      "tree_sitter": {
+        "path": "/usr/bin/tree-sitter",
+        "version": "tree-sitter 0.26.9",
+        "sha256": "ed77f2b00e01b814a1f7b444732413af65242b0c0005f8020894faf36800e709"
+      },
+      "cc": {
+        "path": "/usr/bin/gcc",
+        "version": "gcc (GCC) 16.2.1 20260810\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "sha256": "8aac907d6fbf40394b424b5fa4a2ad1aa291dac7d3a0315c5b415c1f5ace1287"
+      },
+      "cxx": {
+        "path": "/usr/bin/c++",
+        "version": "c++ (GCC) 16.2.1 20260810\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "sha256": "f04191f6a7b2cd7d9a62e1745872b8a6088791e5af6955488c69c9b2c4668bc9"
+      },
+      "platform": {
+        "system": "Linux",
+        "machine": "x86_64"
+      },
+      "environment": {
+        "CFLAGS": null,
+        "CXXFLAGS": null,
+        "CPPFLAGS": null,
+        "LDFLAGS": null,
+        "AR": null,
+        "CXXSTDLIB": null,
+        "CRATE_CC_NO_DEFAULTS": null
+      }
+    },
+    "library": "/home/user/linvast/eval/extractors/kotlin.so",
+    "library_sha256": "9a2db6bb854b0c164c0bd788ae6d1375b745766d80f68af815cd52e82a71046e"
+  },
+  "lua": {
+    "identity": {
+      "schema": 1,
+      "grammar": {
+        "url": "https://github.com/tree-sitter-grammars/tree-sitter-lua",
+        "revision": "10fe0054734eec83049514ea2e718b2a56acd0c9"
+      },
+      "sources": {
+        "files": {
+          "grammar.js": "488317a19510e9390e26c000f21f6c3153e11cb22011f728735e2121e45ec5a1",
+          "package.json": "31e9f6e0a7e24623bfbab58d82ccd9f639f9ebed79a3f5efb5b28f313574e65c",
+          "src/grammar.json": "016172714e10e7b5a3b25433cfd2a9626c983c6ede228fcc8301537da516e462",
+          "src/node-types.json": "12ea1259c9e644754a13068eafd6160a9c5561c7a69e9cb9c8cd6c968b5e09fc",
+          "src/parser.c": "933206d96a78f7785c13b2600182f1527dcd755c200b1271bb5bc4d8da4b17b3",
+          "src/scanner.c": "35bbd630b5a7421d46d2e91185eeea09bf78565d44cb676b63ca20d0f1b54bbd",
+          "src/tree_sitter/alloc.h": "b29c1c9fb7cc82f58c84b376df1297d6e2737a1d655fd356db0859e3c29c2fea",
+          "src/tree_sitter/array.h": "31e60a1bff6f715afacce03b5b70efe42b58371b4f9595dd4af52a577ff9608c",
+          "src/tree_sitter/parser.h": "180b893c8734778fd32f372dfbc27bd6ad1cd2221f26150b31256ff6716320d2",
+          "tree-sitter.json": "cc61c9a4161d5e69eaf7f5e40beb853a7b6cbd4140c171c441317d03e9f7181a"
+        },
+        "sha256": "7c29ae72682f0aaee15fc0b92bc814567dacefc64f201ebb6aca1ea5819c3104"
+      },
+      "tree_sitter": {
+        "path": "/usr/bin/tree-sitter",
+        "version": "tree-sitter 0.26.9",
+        "sha256": "ed77f2b00e01b814a1f7b444732413af65242b0c0005f8020894faf36800e709"
+      },
+      "cc": {
+        "path": "/usr/bin/gcc",
+        "version": "gcc (GCC) 16.2.1 20260810\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "sha256": "8aac907d6fbf40394b424b5fa4a2ad1aa291dac7d3a0315c5b415c1f5ace1287"
+      },
+      "cxx": {
+        "path": "/usr/bin/c++",
+        "version": "c++ (GCC) 16.2.1 20260810\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "sha256": "f04191f6a7b2cd7d9a62e1745872b8a6088791e5af6955488c69c9b2c4668bc9"
+      },
+      "platform": {
+        "system": "Linux",
+        "machine": "x86_64"
+      },
+      "environment": {
+        "CFLAGS": null,
+        "CXXFLAGS": null,
+        "CPPFLAGS": null,
+        "LDFLAGS": null,
+        "AR": null,
+        "CXXSTDLIB": null,
+        "CRATE_CC_NO_DEFAULTS": null
+      }
+    },
+    "library": "/home/user/linvast/eval/extractors/lua.so",
+    "library_sha256": "ab3f654683bd700bfeef0414f11fcecd0e47f1157918a1ce9d402ae971c6605e"
+  },
+  "python": {
+    "identity": {
+      "schema": 1,
+      "grammar": {
+        "url": "https://github.com/tree-sitter/tree-sitter-python",
+        "revision": "26855eabccb19c6abf499fbc5b8dc7cc9ab8bc64"
+      },
+      "sources": {
+        "files": {
+          "grammar.js": "5071cb77def12a276ec71c2c584ef276b1266df720e16f642530bac35c5c2560",
+          "package.json": "cc682da95140c947fa0d67f9307e2017def0b4584c15b60386344ac78853d1a8",
+          "src/grammar.json": "d933cfea6197e57354c9ec86888adbb95971b4372efef514b82e601b5067580d",
+          "src/node-types.json": "6d26089d798b66b9a68dd5f6e278cf1ea00b31537ac48a7efbbe5bb63094c473",
+          "src/parser.c": "53a7bd87ba22c4fdbb8566a2caf848a1478f3ac9d47a1b32677a71de75d75db6",
+          "src/scanner.c": "6db82134ac2d4c90a1a1475487a625cface02662ebda9b7478cad9c7147e9afe",
+          "src/tree_sitter/alloc.h": "b29c1c9fb7cc82f58c84b376df1297d6e2737a1d655fd356db0859e3c29c2fea",
+          "src/tree_sitter/array.h": "5bdf6ed1a78e3409fd443e085ca967a64c188a5d082aaf7f819bccd53a471c94",
+          "src/tree_sitter/parser.h": "180b893c8734778fd32f372dfbc27bd6ad1cd2221f26150b31256ff6716320d2",
+          "tree-sitter.json": "0682bc3796601f623928259e244fa45c113f286cac7606719db792911cf051f9"
+        },
+        "sha256": "7a52d4cbdeeb49ec245ed28c0ad2a88053dd90276212d1f81e07ecf105b5518d"
+      },
+      "tree_sitter": {
+        "path": "/usr/bin/tree-sitter",
+        "version": "tree-sitter 0.26.9",
+        "sha256": "ed77f2b00e01b814a1f7b444732413af65242b0c0005f8020894faf36800e709"
+      },
+      "cc": {
+        "path": "/usr/bin/gcc",
+        "version": "gcc (GCC) 16.2.1 20260810\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "sha256": "8aac907d6fbf40394b424b5fa4a2ad1aa291dac7d3a0315c5b415c1f5ace1287"
+      },
+      "cxx": {
+        "path": "/usr/bin/c++",
+        "version": "c++ (GCC) 16.2.1 20260810\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "sha256": "f04191f6a7b2cd7d9a62e1745872b8a6088791e5af6955488c69c9b2c4668bc9"
+      },
+      "platform": {
+        "system": "Linux",
+        "machine": "x86_64"
+      },
+      "environment": {
+        "CFLAGS": null,
+        "CXXFLAGS": null,
+        "CPPFLAGS": null,
+        "LDFLAGS": null,
+        "AR": null,
+        "CXXSTDLIB": null,
+        "CRATE_CC_NO_DEFAULTS": null
+      }
+    },
+    "library": "/home/user/linvast/eval/extractors/python.so",
+    "library_sha256": "123cf8db9ec8bb105ae308fdd81d4e2cf0bc57a3cdde9f56c0abdbb3eae0882a"
+  }
+}
